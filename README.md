@@ -14,6 +14,8 @@ This repo contains ready-to-use Pods, Deployments, Services, HPAs, and advanced 
 │   └── Cluster_setup_by_kind.yaml
 ├── pods/
 │   └── pod.yaml
+├── replicaset/
+│   └── replicaset.yaml
 ├── deployments/
 │   └── deployment.yaml
 ├── services/
